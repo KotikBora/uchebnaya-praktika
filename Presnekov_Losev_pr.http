@@ -1,0 +1,6 @@
+@Presnekov_Losev_pr_HostAddress = http://localhost:5202
+
+GET {{Presnekov_Losev_pr_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
